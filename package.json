@@ -1,0 +1,23 @@
+
+{
+  "name": "mental-math-king",
+  "version": "0.1.0",
+  "description": "Cute mental math training app with jelly UI",
+  "private": true,
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "build": "tsc && vite build",
+    "build:android": "tsc && vite build && npx cap sync android",
+    "cap-sync": "npx cap sync",
+    "open-android": "npx cap open android"
+  }
+}
